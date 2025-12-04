@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Emily Dickinson</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- PWA essentials -->
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#c634d9">
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+</head>
+<body>
+    <h1>Práctica U2. Actividad 2 v2025 </h1>
+    <p>Sistema funcional que permite la instalación A2HS (Add to Home Screen), mostrando el funcionamiento Display [fullscreen, standalone, minimal-ui, browser].</p>
+
+    <nav>
+        <ul>
+            <li><a href="pagina1.html">Ir a la página 1</a></li>
+            <li><a href="pagina2.html">Ir a la página 2</a></li>
+            <li><a href="pagina3.html">Ir a la página 3</a></li>
+        </ul>
+    </nav>
+
+    <br><br>
+
+    <div class="contenedor-botones">
+        <button id="check">Ver estado del SW</button>
+        <button id="btnNotificacion">Mostrar notificación</button>
+    </div>
+
+    <!-- Botón para instalar la PWA -->
+    <button id="btnInstall" hidden>Instalar PWA</button>
+
+    <!-- Scripts -->
+    <script src="main.js"></script>
+</body>
+</html>
